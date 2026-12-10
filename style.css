@@ -50,7 +50,8 @@ address { font-style: normal; }
 .stay a:focus-visible { outline: 3px solid var(--navy); outline-offset: 4px; }
 .flight-group .leg { margin: 10px 0 0; font-size: 15px; letter-spacing: .02em; color: var(--navy); }
 .icon-bus { vertical-align: -0.15em; margin-right: 6px; }
-.addr { margin: 10px 0 0; text-align: center; font-size: 15px; color: var(--muted); }
+.arrival .addr { align-self: stretch; width: 100%; margin-top: 6px; text-align: center;
+  font-size: 14px; line-height: 1.4; color: var(--muted); }
 .connection { margin: 20px 0; padding-block: 12px; border-block: 1px solid var(--line); color: var(--muted); font-size: 15px; }
 .local-times { margin: 0 40px; color: var(--muted); font-size: 14px; }
 .match { padding: 0; margin-block: 32px 0; overflow: hidden; border-radius: 12px; }
