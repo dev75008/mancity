@@ -28,7 +28,7 @@ body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 va
 h1, h2 { font-family: var(--display); font-weight: 400; line-height: 1.15; text-wrap: balance; }
 h1 { margin: 0 0 12px; font-size: clamp(34px, 5vw, 52px); letter-spacing: -.025em; }
 .trip-dates { margin: 0; font-size: 22px; }
-.depart-date { color: #1b5f39; }
+.depart-date { color: #1b5f39; font-weight: 700; }
 .depart { color: #76090f; font-weight: 700; }
 .group { margin: 24px 0 0; }
 section { padding: 36px 40px; }
