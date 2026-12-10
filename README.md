@@ -1,6 +1,6 @@
 # Week-end à Manchester
 
-Fiche de séjour pour les 12 et 13 décembre 2026 : vol aller Jet2, hôtel ibis budget Manchester Centre Pollard Street, match Manchester City–Chelsea et retour Brussels Airlines via Bruxelles. Voyage destiné à emmener des enfants malades voir Manchester City. Page unique, sans navigation ni onglets.
+Fiche de séjour pour les 12 et 13 décembre 2026 : vol aller Jet2, hôtel ibis budget Manchester Centre Pollard Street, match Manchester City–Chelsea et retours Brussels Airlines via Bruxelles et easyJet vers Genève. Voyage destiné à emmener des enfants malades voir Manchester City. Page unique, sans navigation ni onglets.
 
 Site : https://dev75008.github.io/mancity/
 
@@ -14,7 +14,8 @@ Le cœur de l’association et la photo de Rayan Cherki, fournis par l’organis
 - Match : Manchester City–Chelsea, samedi 12 décembre 2026 à l’Etihad Stadium, 17 h 30 à Manchester / 18 h 30 en France (CET). Capture fournie par l’organisateur : assets/match-manchester-city-chelsea.png.
 - Aller du 12 décembre : Jet2 LS946, Lyon 10 h 45, Manchester 11 h 45.
 - Aller des 6 personnes depuis Grenoble le 12 décembre : Ryanair FR1431, Grenoble (GNB) 13 h 30, Manchester (MAN) 14 h 30, horaires locaux. Synthèse de la capture fournie par l’organisateur ; aucun numéro de réservation publié.
-- Retour du 13 décembre : Brussels Airlines, Manchester 17 h 25, Bruxelles 19 h 50 puis 21 h 05, Lyon 22 h 30.
+- Retour du 13 décembre, Brussels Airlines (17 personnes) : Manchester 17 h 25, Bruxelles 19 h 50 puis 21 h 05, Lyon 22 h 30.
+- Retour du 13 décembre, easyJet EZY2189 : Manchester 15 h 15, Genève 18 h 10, horaires locaux. Effectif sur ce vol non communiqué.
 
 Les horaires proviennent des captures fournies le 6 novembre 2026, conservées dans assets/. Aucun achat effectué par l’agent.
 
