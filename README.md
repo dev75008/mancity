@@ -16,7 +16,7 @@ Le cœur de l’association et la photo de Rayan Cherki, fournis par l’organis
 - Aller des 6 personnes depuis Grenoble le 12 décembre : Ryanair FR1431, Grenoble (GNB) 13 h 30, Manchester (MAN) 14 h 30, horaires locaux. Synthèse de la capture fournie par l’organisateur ; aucun numéro de réservation publié.
 - Retour du 13 décembre, easyJet EZY2189 (4 personnes) : Manchester 15 h 15, Genève 18 h 10, horaires locaux.
 - Transfert du 13 décembre, BlaBlaCar Bus N 3812 (4 personnes) : Genève Aéroport 19 h 15, arrivée gare routière Gerland, 52 avenue Tony Garnier, Lyon, à 21 h 20.
-- Retour du 13 décembre, Brussels Airlines (17 personnes) : Manchester 17 h 25, Bruxelles 19 h 50 puis 21 h 05, Lyon 22 h 30.
+- Retour du 13 décembre, Brussels Airlines (17 personnes) : vol SN 2178 Manchester 17 h 25, Bruxelles 19 h 50, puis vol SN 3593 Bruxelles 21 h 05, Lyon 22 h 30.
 
 Les horaires proviennent des captures fournies le 6 novembre 2026, conservées dans assets/. Aucun achat effectué par l’agent.
 
